@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CozyCup Cafe | Aaron John Yumul</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.jpg" alt="Aaron Logo" class="logo-img">
+        <span>AARON</span>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="theme-container" id="theme-toggle" role="button" tabindex="0" aria-label="Toggle dark mode">
+        <span id="theme-text">Dark Mode</span>
+        <div class="toggle-switch"><div class="toggle-circle"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- DETAIL HERO -->
+  <section class="detail-hero">
+    <a href="projects.html" class="detail-back-link">← Back to Projects</a>
+    <div class="detail-hero-meta">
+      <div class="detail-hero-left">
+        <h1>CozyCup Cafe Website</h1>
+        <p class="detail-tagline">A warm and inviting café website that tells the story of CozyCup — a place where coffee is more than just a drink; it's an experience.</p>
+        <div class="detail-hero-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="detail-hero-links">
+        <a href="https://aaron-yumul.github.io/CozyCup-Cafe/" class="detail-link-btn live">🌐 Live Demo</a>
+        <a href="https://github.com/Aaron-Yumul/CozyCup-Cafe.git" class="detail-link-btn github">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub Repo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAIL BODY -->
+  <section class="detail-body">
+    <div class="detail-grid">
+      <div>
+        <div class="detail-screenshots reveal">
+          <h2>SCREENSHOTS</h2>
+          <div class="screenshots-grid">
+            <img src="images/cozycup-home.JPG" alt="CozyCup Homepage" onclick="openLightbox(this.src)">
+            <img src="images/cozycup-menu.JPG" alt="CozyCup Menu Page" onclick="openLightbox(this.src)">
+            <img src="images/cozycup-about.JPG" alt="CozyCup About Section" onclick="openLightbox(this.src)">
+          </div>
+        </div>
+
+        <div class="detail-overview reveal">
+          <h2>PROJECT OVERVIEW</h2>
+          <p>CozyCup Cafe Website is a front-end web project built to present a fictional coffee shop in a clean, welcoming, and modern way. The goal was to design a site that reflects the café's brand identity — warm, approachable, and quality-focused.</p>
+          <p>The website features a hero section with a compelling call-to-action, a full menu display, an about section highlighting the café's story, and a contact/location area. The design prioritizes readability and user experience across all devices.</p>
+
+          <h2>KEY FEATURES</h2>
+          <ul class="feature-list">
+            <li>Responsive hero section with background imagery and CTA button</li>
+            <li>Interactive menu section with categorized drink and food items</li>
+            <li>About Us page featuring the café's story and team</li>
+            <li>Smooth scroll navigation with sticky header</li>
+            <li>Contact section with embedded map and opening hours</li>
+            <li>Fully responsive layout for mobile, tablet, and desktop</li>
+            <li>Dark/light aesthetic using CSS custom properties</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="detail-sidebar">
+        <div class="detail-sidebar-box reveal">
+          <h3>PROJECT INFO</h3>
+          <div class="sidebar-info-row">
+            <div class="sidebar-info-item"><strong>Date</strong><span>October 24, 2025</span></div>
+            <div class="sidebar-info-item"><strong>Type</strong><span>Front-End Web Project</span></div>
+            <div class="sidebar-info-item"><strong>Role</strong><span>Web Developer &amp; Designer</span></div>
+            <div class="sidebar-info-item"><strong>Status</strong><span>Completed</span></div>
+          </div>
+        </div>
+
+        <div class="detail-sidebar-box reveal reveal-delay-1">
+          <h3>TECHNOLOGIES</h3>
+          <div class="sidebar-tech-list">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">Google Fonts</span>
+          </div>
+        </div>
+
+        <div class="detail-sidebar-box reveal reveal-delay-2">
+          <h3>LINKS</h3>
+          <a href="https://aaron-yumul.github.io/CozyCup-Cafe/" class="sidebar-link-full live">🌐 View Live Demo</a>
+          <a href="https://github.com/Aaron-Yumul/CozyCup-Cafe.git" class="sidebar-link-full github">⌥ GitHub Repository</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+    <img id="lightbox-img" src="" alt="Screenshot enlarged">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="projects.html">Projects</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Socials</h3>
+        <p><a href="https://www.facebook.com/aaron.yumul.77/" target="_blank" rel="noopener">Facebook</a></p>
+        <p><a href="https://www.instagram.com/aaron_yumul/" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="https://www.linkedin.com/in/aaron-john-yumul0504/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>+63 976 021 9321</p>
+        <p>+63 998 399 6342</p>
+        <p>aaronjohnyumul526@gmail.com</p>
+        <p>Angeles City, Pampanga</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Aaron John Yumul. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

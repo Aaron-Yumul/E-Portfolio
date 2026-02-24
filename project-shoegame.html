@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShoeGame Website | Aaron John Yumul</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.jpg" alt="Aaron Logo" class="logo-img">
+        <span>AARON</span>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="theme-container" id="theme-toggle" role="button" tabindex="0" aria-label="Toggle dark mode">
+        <span id="theme-text">Dark Mode</span>
+        <div class="toggle-switch"><div class="toggle-circle"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- DETAIL HERO -->
+  <section class="detail-hero">
+    <a href="projects.html" class="detail-back-link">← Back to Projects</a>
+    <div class="detail-hero-meta">
+      <div class="detail-hero-left">
+        <h1>ShoeGame Website</h1>
+        <p class="detail-tagline">A UI/UX design project for a community-driven sneaker platform — built to inspire and connect sneaker enthusiasts through design showcases, stories, and culture content.</p>
+        <div class="detail-hero-tags">
+          <span class="tag">Figma</span>
+          <span class="tag">UI Design</span>
+          <span class="tag">Prototyping</span>
+        </div>
+      </div>
+      <div class="detail-hero-links">
+        <a href="https://www.figma.com/proto/Zk3PnB0MpVm9DpLarwLetL/SNKRHDS---Feature-Page?node-id=1-23&p=f&t=YmGPnEVHNk9oM3sq-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1" class="detail-link-btn live">🌐 Live Demo</a>
+        <a href="https://www.figma.com/design/Zk3PnB0MpVm9DpLarwLetL/SNKRHDS---Feature-Page?node-id=0-1&p=f&t=YmGPnEVHNk9oM3sq-0" class="detail-link-btn github">
+          
+          Figma Overview
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAIL BODY -->
+  <section class="detail-body">
+    <div class="detail-grid">
+      <div>
+        <div class="detail-screenshots reveal">
+          <h2>SCREENSHOTS</h2>
+          <div class="screenshots-grid">
+            <img src="images/shoegame-home.JPG" alt="ShoeGame Homepage" onclick="openLightbox(this.src)">
+            <img src="images/shoegame-about.JPG" alt="ShoeGame About Page" onclick="openLightbox(this.src)">
+            <img src="images/shoegame-feature.JPG" alt="ShoeGame Feature Page" onclick="openLightbox(this.src)">
+          </div>
+        </div>
+
+        <div class="detail-overview reveal">
+          <h2>PROJECT OVERVIEW</h2>
+          <p>ShoeGame Website is a UI/UX design project created in Figma for people with a strong passion for sneaker culture. It goes beyond just listing shoes — it aims to build a sense of community by showcasing designs, sharing enthusiast stories, and highlighting the culture behind the kicks.</p>
+          <p>The project focused heavily on wireframing, visual hierarchy, and high-fidelity prototyping. Emphasis was placed on clean layout, strong typography, and visual storytelling to capture the energy of the sneaker world.</p>
+
+          <h2>KEY FEATURES</h2>
+          <ul class="feature-list">
+            <li>Bold homepage design with sneaker imagery and brand statement</li>
+            <li>Featured sneaker showcase with details on design and colorways</li>
+            <li>Community stories section highlighting sneaker culture narratives</li>
+            <li>Latest updates feed for drops, collabs, and community news</li>
+            <li>Mobile-first design approach with responsive layouts</li>
+            <li>High-fidelity interactive prototype built in Figma</li>
+            <li>Consistent design system with reusable components and style guide</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="detail-sidebar">
+        <div class="detail-sidebar-box reveal">
+          <h3>PROJECT INFO</h3>
+          <div class="sidebar-info-row">
+            <div class="sidebar-info-item"><strong>Date</strong><span>November 16, 2024</span></div>
+            <div class="sidebar-info-item"><strong>Type</strong><span>UI/UX Design Project</span></div>
+            <div class="sidebar-info-item"><strong>Role</strong><span>UI/UX Designer</span></div>
+            <div class="sidebar-info-item"><strong>Status</strong><span>Completed</span></div>
+          </div>
+        </div>
+
+        <div class="detail-sidebar-box reveal reveal-delay-1">
+          <h3>TECHNOLOGIES</h3>
+          <div class="sidebar-tech-list">
+            <span class="tag">Figma</span>
+            <span class="tag">UI Design</span>
+            <span class="tag">UX Research</span>
+            <span class="tag">Wireframing</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">Design System</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+    <img id="lightbox-img" src="" alt="Screenshot enlarged">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="projects.html">Projects</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Socials</h3>
+        <p><a href="https://www.facebook.com/aaron.yumul.77/" target="_blank" rel="noopener">Facebook</a></p>
+        <p><a href="https://www.instagram.com/aaron_yumul/" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="https://www.linkedin.com/in/aaron-john-yumul0504/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>+63 976 021 9321</p>
+        <p>+63 998 399 6342</p>
+        <p>aaronjohnyumul526@gmail.com</p>
+        <p>Angeles City, Pampanga</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Aaron John Yumul. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

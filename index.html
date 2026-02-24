@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaron John Yumul | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.jpg" alt="Aaron Logo" class="logo-img">
+        <span>AARON</span>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="theme-container" id="theme-toggle" role="button" tabindex="0" aria-label="Toggle dark mode">
+        <span id="theme-text">Dark Mode</span>
+        <div class="toggle-switch"><div class="toggle-circle"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <span class="hero-greeting">Hi, I am</span>
+      <h2>Aaron John Yumul</h2>
+      <p class="hero-tagline">
+        Web Developer
+        <span>·</span>
+        IT Student
+        <span>·</span>
+        UI/UX Designer
+      </p>
+      <p class="hero-bio">
+        I'm a 3rd year IT student at Holy Angel University, passionate about
+        building websites that are clean, organized, and easy to use. I focus
+        on simple layouts and great user experiences.
+      </p>
+      <div class="hero-cta">
+        <a href="projects.html" class="hero-btn-primary">View Portfolio</a>
+        <a href="contact.html" class="hero-btn-secondary">
+          Hire Me
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="featured-section">
+    <div class="featured-header reveal">
+      <div class="featured-header-left">
+        <span class="featured-eyebrow">Portfolio Highlights</span>
+        <h2>FEATURED PROJECTS</h2>
+      </div>
+      <a href="projects.html" class="featured-view-all">View All Projects →</a>
+    </div>
+
+    <div class="featured-grid">
+      <a href="project-cozycup.html" class="feat-card reveal reveal-delay-1">
+        <div class="feat-card-thumb">
+          <img src="images/project-cozycup.JPG" alt="CozyCup Cafe Website">
+          <div class="feat-card-thumb-overlay"><span>View Project</span></div>
+        </div>
+        <div class="feat-card-body">
+          <div class="feat-card-tags">
+            <span class="feat-card-tag">HTML5</span>
+            <span class="feat-card-tag">CSS3</span>
+            <span class="feat-card-tag">JavaScript</span>
+          </div>
+          <h3 class="feat-card-title">CozyCup Cafe Website</h3>
+          <p class="feat-card-desc">A warm café website sharing what makes CozyCup special. Coffee is more than just a drink — it's an experience.</p>
+          <div class="feat-card-footer">
+            <span class="feat-card-date">October 24, 2025</span>
+            <div class="feat-card-arrow">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="project-sneakerheads.html" class="feat-card reveal reveal-delay-2">
+        <div class="feat-card-thumb">
+          <img src="images/project-sneakerheads.JPG" alt="SNEAKERHEADS Website">
+          <div class="feat-card-thumb-overlay"><span>View Project</span></div>
+        </div>
+        <div class="feat-card-body">
+          <div class="feat-card-tags">
+            <span class="feat-card-tag">HTML5</span>
+            <span class="feat-card-tag">CSS3</span>
+            <span class="feat-card-tag">JavaScript</span>
+          </div>
+          <h3 class="feat-card-title">SNEAKERHEADS Website</h3>
+          <p class="feat-card-desc">A local sneaker drops platform keeping enthusiasts updated with the latest releases and trending kicks.</p>
+          <div class="feat-card-footer">
+            <span class="feat-card-date">September 12, 2025</span>
+            <div class="feat-card-arrow">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="project-shoegame.html" class="feat-card reveal reveal-delay-3">
+        <div class="feat-card-thumb">
+          <img src="images/project-shoegame.JPG" alt="ShoeGame Website">
+          <div class="feat-card-thumb-overlay"><span>View Project</span></div>
+        </div>
+        <div class="feat-card-body">
+          <div class="feat-card-tags">
+            <span class="feat-card-tag">Figma</span>
+            <span class="feat-card-tag">UI Design</span>
+          </div>
+          <h3 class="feat-card-title">ShoeGame Website</h3>
+          <p class="feat-card-desc">A community-driven platform showcasing sneaker designs, stories, and culture for passionate sneaker enthusiasts.</p>
+          <div class="feat-card-footer">
+            <span class="feat-card-date">November 16, 2024</span>
+            <div class="feat-card-arrow">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-container reveal">
+      <h2>Let's Work Together</h2>
+      <p>Interested in collaborating? Let's create something amazing together!</p>
+      <a href="contact.html" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="projects.html">Projects</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Socials</h3>
+        <p><a href="https://www.facebook.com/aaron.yumul.77/" target="_blank" rel="noopener">Facebook</a></p>
+        <p><a href="https://www.instagram.com/aaron_yumul/" target="_blank" rel="noopener">Instagram</a></p>
+        <p><a href="https://www.linkedin.com/in/aaron-john-yumul0504/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>+63 976 021 9321</p>
+        <p>+63 998 399 6342</p>
+        <p>aaronjohnyumul526@gmail.com</p>
+        <p>Angeles City, Pampanga</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Aaron John Yumul. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
